@@ -1,4 +1,4 @@
-package com.example;
+package com.soares;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 

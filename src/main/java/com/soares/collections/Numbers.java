@@ -1,4 +1,4 @@
-package com.example.collections;
+package com.soares.collections;
 
 import java.util.List;
 
