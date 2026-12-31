@@ -12,7 +12,7 @@ public class BirdWatcherTest {
 
     @Test
     void testLastWeek() {
-        int[] currentWeek = { 1, 2, 3, 4 };
+        int[] currentWeek = { 0, 2, 5, 3, 7, 8, 4 };
         new BirdWatcher(currentWeek);
         int[] lastWeek = BirdWatcher.getLastWeek();
         assertArrayEquals(currentWeek, lastWeek);
